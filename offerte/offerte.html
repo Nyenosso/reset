@@ -17,10 +17,10 @@
   .brand span { color:var(--mute); font-weight:400; display:block; }
   .meta { text-align:right; color:var(--mute); }
   .meta b { color:var(--ink); font-weight:500; }
-  h1 { font-weight:500; font-size:40pt; letter-spacing:-0.045em; line-height:0.95; margin:9mm 0 2.5mm; }
+  h1 { font-weight:500; font-size:40pt; letter-spacing:-0.045em; line-height:0.95; margin:6mm 0 2mm; }
   h1 .dot { color:var(--accent); }
   .sub { font-size:11pt; letter-spacing:-0.01em; max-width:130mm; }
-  .parties { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8mm; margin:6mm 0 5mm; padding-top:3.5mm; border-top:1px solid var(--ink); }
+  .parties { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8mm; margin:5mm 0 4mm; padding-top:3mm; border-top:1px solid var(--ink); }
   .label { font-size:7pt; text-transform:uppercase; letter-spacing:0.08em; color:var(--mute); margin-bottom:1.5mm; }
   h2 { font-size:7pt; text-transform:uppercase; letter-spacing:0.08em; color:var(--mute); font-weight:500; margin-bottom:2.5mm; }
   .intro { margin-bottom:5mm; max-width:160mm; }
@@ -28,6 +28,7 @@
   td, th { padding:1.5mm 0; vertical-align:top; border-bottom:1px solid var(--line); text-align:left; }
   th { font-weight:500; font-size:7pt; text-transform:uppercase; letter-spacing:0.08em; color:var(--mute); border-bottom:1px solid var(--ink); }
   td.n { color:var(--mute); width:7mm; }
+  td.d, th.d { width:30mm; color:var(--mute); white-space:nowrap; padding-left:4mm; }
   td.h, th.h { text-align:right; width:16mm; white-space:nowrap; }
   td small { display:block; color:var(--mute); font-size:7.8pt; }
   td b { font-weight:500; }
@@ -39,13 +40,13 @@
   .sum .incl td { color:var(--mute); border-bottom:none; padding-top:0; }
   .note { color:var(--mute); }
   .note p + p { margin-top:2mm; }
-  .cols { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8mm; margin-top:6mm; }
+  .cols { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8mm; margin-top:5mm; }
   ul { list-style:none; }
   li { padding-left:3.2mm; position:relative; margin-bottom:0.9mm; }
   li::before { content:""; position:absolute; left:0; top:0.62em; width:1.4mm; height:1px; background:var(--ink); }
-  .sign { margin-top:auto; padding-top:6mm; display:grid; grid-template-columns:1fr 1fr; gap:12mm; }
+  .sign { margin-top:auto; padding-top:4mm; display:grid; grid-template-columns:1fr 1fr; gap:12mm; }
   .sign > div { border-top:1px solid var(--ink); padding-top:2mm; }
-  .sign .ln { height:12mm; } .sign .sm { color:var(--mute); }
+  .sign .ln { height:9mm; } .sign .sm { color:var(--mute); }
   .foot { margin-top:5mm; display:flex; justify-content:space-between; color:var(--mute); font-size:7.2pt; }
 </style>
 </head>
@@ -63,42 +64,38 @@
   <div class="parties">
     <div><div class="label">Voor</div>Overload Studios<br>t.a.v. [naam contactpersoon]<br>[adres]<br>[postcode, plaats]</div>
     <div><div class="label">Van</div>Lennard Nyenhuis<br>[adres]<br>[postcode, plaats]<br>lennardnyenhuis@gmail.com</div>
-    <div><div class="label">Planning</div>2 weken, op di · do · vr<br>Start: dinsdag 1 december<br>Oplevering: vrijdag 11 december<br><span class="note">mits content en feedback op tijd</span></div>
+    <div><div class="label">Planning</div>Start: dinsdag 1 december<br>Bouw klaar: zondag 13 december<br>Oplevering: vrijdag 18 december<br><span class="note">mits content en feedback op tijd</span></div>
   </div>
 
   <p class="intro">Een nieuwe website die laat zien wat Overload Studios is: een persoonlijke PT-studio met een sterk team. Bezoekers vinden snel de informatie over de studio, locatie, tarieven en trainers, en plannen direct een afspraak in. De bestaande huisstijl blijft de basis. Ik scherp die aan tot een consistente, professionele uitstraling, zonder dat het herkenbare verdwijnt.</p>
 
-  <h2>Werkzaamheden</h2>
+  <h2>Werkzaamheden en planning</h2>
   <table>
-    <thead><tr><th></th><th>Onderdeel</th><th class="h">Uren</th></tr></thead>
+    <thead><tr><th></th><th>Onderdeel</th><th class="d">Wanneer</th><th class="h">Uren</th></tr></thead>
     <tbody>
-      <tr><td class="n">01</td><td><b>Kick-off en inventarisatie</b><small>Doelen, doelgroep, sitemap en content op een rij; bestaande site en huisstijl doorlopen.</small></td><td class="h">4</td></tr>
-      <tr><td class="n">02</td><td><b>Huisstijl aanscherpen</b><small>Kleurgebruik, typografie, beeldrichtlijnen en webversie van het logo in een korte stijlgids.</small></td><td class="h">6</td></tr>
-      <tr><td class="n">03</td><td><b>Ontwerp</b><small>Homepage en paginatemplates voor desktop en mobiel, inclusief één feedbackronde.</small></td><td class="h">10</td></tr>
-      <tr><td class="n">04</td><td><b>Bouw in Semplice v7</b><small>Home, De studio, Tarieven, Team, Locatie &amp; contact en Afspraak maken.</small></td><td class="h">16</td></tr>
-      <tr><td class="n">05</td><td><b>FitSociety-planner</b><small>Agenda-widget inbouwen en vormgeven in de huisstijl, testen op desktop en mobiel.</small></td><td class="h">4</td></tr>
-      <tr><td class="n">06</td><td><b>Motion en interactie</b><small>Subtiele animaties en overgangen die de site levendig maken zonder af te leiden.</small></td><td class="h">3</td></tr>
-      <tr><td class="n">07</td><td><b>Afronding</b><small>Responsive controle, basis-SEO, laadsnelheid, Google Maps en formulieren.</small></td><td class="h">3</td></tr>
-      <tr><td class="n">08</td><td><b>Oplevering</b><small>Laatste feedbackronde, livegang en korte uitleg zodat jullie zelf teksten en foto’s kunnen aanpassen.</small></td><td class="h">2</td></tr>
+      <tr><td class="n">01</td><td><b>Voorbereiding</b><small>Kick-off, doelen en doelgroep, sitemap, content en huisstijl inventariseren, moodboard.</small></td><td class="d">di 1 dec</td><td class="h">7</td></tr>
+      <tr><td class="n">02</td><td><b>Ontwerp maken en delen</b><small>Ontwerp in Figma: aangescherpte huisstijl, homepage en paginatemplates voor desktop en mobiel. Gedeeld ter feedback.</small></td><td class="d">do 3 – zo 6 dec</td><td class="h">17</td></tr>
+      <tr><td class="n">03</td><td><b>Bouwen van de website</b><small>Bouw in Semplice v7: Home, De studio, Tarieven, Team, Locatie &amp; contact en Afspraak maken met de FitSociety-planner. Responsive, basis-SEO en subtiele motion.</small></td><td class="d">di 8 – zo 13 dec</td><td class="h">24</td></tr>
+      <tr><td class="n">04</td><td><b>Feedback en oplevering</b><small>Twee feedbackrondes verwerken, livegang en korte uitleg zodat jullie zelf teksten en foto’s kunnen aanpassen.</small></td><td class="d">week van 15 dec</td><td class="h">6</td></tr>
     </tbody>
   </table>
 
   <div class="sum">
     <div class="note">
-      <p>Ik werk normaal tegen een uurtarief van € 60. Omdat ik zelf in de studio train en Overload van binnenuit ken, geef ik jullie een collegakorting. Jullie betalen een vaste projectprijs, dus geen verrassingen achteraf.</p>
-      <p>Extra werk buiten deze offerte reken ik alleen na overleg af, tegen € 55 per uur.</p>
+      <p>Onderdeel 1 t/m 3 rond ik binnen twee weken af; daarna volgen feedback en oplevering, met livegang uiterlijk vrijdag 18 december.</p>
+      <p>Ik werk normaal tegen € 60 per uur. Omdat ik zelf in de studio train en Overload van binnenuit ken, geef ik jullie een collegakorting. Jullie betalen een vaste projectprijs, dus geen verrassingen achteraf. Extra werk buiten deze offerte alleen na overleg, tegen € 55 per uur.</p>
     </div>
     <table>
-      <tr><td>48 uur × € 60</td><td>€ 2.880,00</td></tr>
-      <tr class="disc"><td>Collegakorting</td><td>– € 240,00</td></tr>
-      <tr class="total"><td>Totaal excl. btw</td><td>€ 2.640,00</td></tr>
-      <tr class="incl"><td>21% btw € 554,40 · incl. btw</td><td>€ 3.194,40</td></tr>
+      <tr><td>54 uur × € 60</td><td>€ 3.240,00</td></tr>
+      <tr class="disc"><td>Collegakorting</td><td>– € 270,00</td></tr>
+      <tr class="total"><td>Totaal excl. btw</td><td>€ 2.970,00</td></tr>
+      <tr class="incl"><td>21% btw € 623,70 · incl. btw</td><td>€ 3.593,70</td></tr>
     </table>
   </div>
 
   <div class="cols">
     <div><h2>Inbegrepen</h2><ul>
-      <li>Twee feedbackrondes</li><li>Responsive voor mobiel, tablet en desktop</li><li>Stijlgids voor web</li><li>Uitleg om zelf content te beheren</li></ul></div>
+      <li>Twee feedbackrondes</li><li>Responsive voor mobiel, tablet en desktop</li><li>Figma-ontwerp en stijlgids voor web</li><li>Uitleg om zelf content te beheren</li></ul></div>
     <div><h2>Niet inbegrepen</h2><ul>
       <li>Hosting en domeinnaam</li><li>Semplice-licentie en FitSociety-abonnement</li><li>Fotografie, video en copywriting</li><li>Onderhoud na oplevering</li></ul></div>
     <div><h2>Voorwaarden</h2><ul>
