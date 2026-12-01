@@ -152,8 +152,18 @@ el.form.addEventListener("submit", () => {
   werkKnopBij();
 });
 
+// Twee keer tikken om te verwijderen (geen pop-up nodig).
+function resetVerwijder() {
+  el.verwijder.textContent = "Verwijderen";
+  delete el.verwijder.dataset.zeker;
+}
+el.blad.addEventListener("close", resetVerwijder);
 el.verwijder.addEventListener("click", () => {
-  if (!confirm("Deze notitie definitief verwijderen?")) return;
+  if (!el.verwijder.dataset.zeker) {
+    el.verwijder.dataset.zeker = "1";
+    el.verwijder.textContent = "Zeker? Tik nogmaals";
+    return;
+  }
   notes = notes.filter((x) => x.id !== huidigId);
   bewaarNotes();
   huidigId = null;

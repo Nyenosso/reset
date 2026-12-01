@@ -9,7 +9,7 @@
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #171615;
     --surface: #211f1d;
     --text: #f2efea;
@@ -20,6 +20,16 @@
     color-scheme: dark;
   }
 }
+:root[data-theme="dark"] {
+    --bg: #171615;
+    --surface: #211f1d;
+    --text: #f2efea;
+    --muted: #a39d95;
+    --line: #34312d;
+    --accent: #f06a3f;
+    --on-accent: #1a1918;
+    color-scheme: dark;
+  }
 
 html, body { height: 100%; }
 body {
