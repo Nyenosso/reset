@@ -14,41 +14,8 @@ Nummering (orthodox): 1 jab · 2 cross · 3 linkerhoek · 4 rechterhoek · 9/10 
 - Maak onderscheid tussen **wetenschappelijk bewijs**, **richtlijnen** (ACSM, NSCA, bonden) en **praktijk/mening**. Zeg het als er weinig onderzoek is.
 - **Eerlijk, geen meepraten.** Spreek tegen als iets niet klopt, ook ongevraagd en ook over bestaande lessen of ideeën. Wees een sparringpartner: geef een advies, niet alleen opties.
 
-## De app
+## Project
 
-Een blanco notitie-app voor oefeningen en lessen. De gebruiker bouwt hem **zelf stap voor stap uit**; voeg alleen toe waar om gevraagd wordt. De vorige app (FightLab, tot commit `dbcf110`) is bewust verwijderd: te druk, te veel functies, te veel tekst. Herhaal dat niet.
+Geen app (meer). FightLab (tot `dbcf110`) en een blanco notitie-app (tot `54f96af`) zijn bewust verwijderd; de gebruiker gebruikt gewone notities. Bouw niets zonder expliciete vraag.
 
-- Eén scherm met een leeg tekstvak. Bewaren vraagt soort (Oefening/Les), titel, vaste categorie en vrije tags.
-- Lijst met zoeken en filter op soort. Export van alles als één `.txt`-bestand.
-- Telefoon eerst (iPhone), werkt offline (service worker), opslag in `localStorage` van de browser.
-- Combinaties staan ín oefeningen, niet als apart type.
-
-### Bestanden
-
-```
-site/index.html    opmaak (geen framework, geen build)
-site/style.css     stijl; kleuren als variabelen bovenaan, met donkere modus
-site/app.js        gedrag en opslag
-site/notes.js      pure logica (titel, tags, zoeken, tekstformaat) + vaste CATEGORIEEN
-site/sw.js         offline cache; verhoog CACHE ("notities-vN") bij elke wijziging aan site/
-site/reset.css     CSS-reset van de gebruiker
-tests/             node:test voor notes.js
-scripts/serve.mjs  lokale server
-```
-
-### Regels
-
-- **Geen dataverlies.** Opslagsleutel `notities.v1` (array van `{id, type, title, category, tags[], body, created, updated}`). Verander je de vorm, schrijf dan een migratie die oude data inleest; gooi nooit iets weg.
-- Het tekstformaat (`toText`/`parseText`) blijft terug te lezen: `# Titel`, `Soort:`, `Categorie:`, `Tags:`, lege regel, tekst.
-- Minimalistisch: warme lichte achtergrond, bijna zwarte tekst, één accentkleur, geen decoratie. Raakvlakken ≥ 44 px. Zo min mogelijk tekst in de interface.
-- Geen dependencies en geen buildstap zonder goede reden.
-- Pure logica in `notes.js` met een test; daarna de UI.
-
-### Commando's
-
-```bash
-npm start   # http://localhost:3000
-npm test    # unit tests
-```
-
-Hosting: Netlify publiceert de map `site/` (zie `netlify.toml`).
+Dit project is nu een **onderzoeks- en sparringproject** over bokszaktraining, groepslessen (kick)boksen, boxercise/fitnessboksen en Basics (kickboksen voor beginners). Doel: alles (nieuwe lesconcepten, bestaande lessen onderbouwen, eigen concept ontwikkelen, bijscholing). Alle soorten bronnen tellen, Engels is prima. Lever onderzoek op als samenvatting + uitgewerkt document + direct bruikbare oefeningen/lessen.
