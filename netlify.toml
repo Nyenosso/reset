@@ -1,10 +1,6 @@
-# Netlify: statische export van Next.js
+# Statische site, geen build nodig.
 [build]
-  command = "npm run build"
-  publish = "out"
-
-[build.environment]
-  NODE_VERSION = "22"
+  publish = "site"
 
 [[headers]]
   for = "/sw.js"
