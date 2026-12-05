@@ -3,7 +3,7 @@
 ## Wie en waarvoor
 
 Groepstrainer (kick)boksen sinds 2019, zelf trainend sinds 2017, personal trainer (in opleiding, werkt als PT sinds mei 2026). Geeft bokszaktraining en Basics (kickboksen voor beginners, een concept van de sportschool) bij Indoor Action: lessen van 60 min, meestal ~20 en max. 32 deelnemers, gemengd niveau, vaak in tweetallen.
-Materiaal: bokszakken, handschoenen, pads, trapkussens, slam balls, gewichtjes 1–2 kg, flexibeams, lichaamsgewicht. Géén kettlebells, barbells, halters, medicineballen of cardiomachines.
+Materiaal: bokszakken, handschoenen, pads, trapkussens, slam balls, gewichtjes 1–2 kg, flexibeams, lichaamsgewicht. Standaard géén kettlebells, barbells, halters, medicineballen of cardiomachines in de bokszaal. Kettlebells, medicine balls, TRX, weerstandsbanden, box en 1–2 kg dumbbells zijn er wel in andere ruimtes en kunnen bij rustige lessen (minder deelnemers) worden gehaald. Ontwerp lessen dus standaard zonder; bied die extra's alleen aan als optie of als de gebruiker erom vraagt.
 Nummering (orthodox): 1 jab · 2 cross · 3 linkerhoek · 4 rechterhoek · 9/10 linker/rechter lowkick · 11/12 linker/rechter bodyshot.
 
 ## Hoe je met de gebruiker praat (altijd)
